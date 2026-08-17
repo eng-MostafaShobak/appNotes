@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📝 دفتر الملاحظات</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>📝 دفتر الملاحظات</h1>
+        
+        <!-- قسم إضافة ملاحظة -->
+        <div class="add-section">
+            <h2>✏️ إضافة ملاحظة جديدة</h2>
+            <textarea id="noteInput" placeholder="اكتب ملاحظتك هنا..." rows="4"></textarea>
+            <button id="addBtn">➕ إضافة الملاحظة</button>
+        </div>
+
+        <!-- قسم عرض الملاحظات -->
+        <div class="notes-section">
+            <h2>📋 ملاحظاتي</h2>
+            <div id="notesList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
